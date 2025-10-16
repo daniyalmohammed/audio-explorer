@@ -1,0 +1,4 @@
+Category: Coughing
+Original filename: 1-19111-A-24.wav
+Duration: 5.00 seconds
+Sample rate: 44100 Hz
